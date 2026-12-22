@@ -1,0 +1,10 @@
+DOCUCHECK SAMPLE – TEXT
+1. Introduction
+2. Scope
+4. Results
+
+The team are ready to recieve the final file.
+This is is an example with extra  spaces .
+The meeting date is 31/02/2026.
+Please contact support..example@example.com
+TODO: confirm the final figures.
